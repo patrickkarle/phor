@@ -1,0 +1,17 @@
+/* TEAM */
+
+Founder: Patrick Karle
+Email: patrick.karle@phor.io
+GitHub: github.com/patrickkarle
+Brand: https://phor.io
+Location: United States
+
+/* SITE */
+
+Last update: 2026-05-29
+Standards: HTML5, ARIA, semantic HTML, JSON-LD structured data
+IDE: VS Code
+Hosting: GitHub Pages
+DNS: DreamHost
+Typography: IBM Plex Sans (Google Fonts)
+License: Apache 2.0 (source available at github.com/patrickkarle/phor)

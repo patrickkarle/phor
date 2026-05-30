@@ -1,0 +1,46 @@
+# Phor
+
+> Phor is a software company building capability-mediation protocols and integrated environments for agentic software composition. The Phor system governs how AI agents and large language models operate within software systems through bounded capability authorization, multi-agent orchestration, and audit-trail discipline.
+
+The architectural thesis: bounded outcomes != censored behavior. Safety lives in a non-invasive protocol layer external to the model, rather than via internal training constraints.
+
+## About Phor
+
+- [Phor home](https://phor.io): Brand, products, and services overview
+- [ASHE Protocol Specification](https://github.com/patrickkarle/ashe-spec): Open capability-broker protocol for the agent era. Apache 2.0 with patent grant.
+
+## Key Documents (ASHE Protocol)
+
+- [MANIFESTO](https://github.com/patrickkarle/ashe-spec/blob/master/MANIFESTO.md): What ASHE is, in plain language
+- [VISION](https://github.com/patrickkarle/ashe-spec/blob/master/VISION.md): Technical-strategic statement
+- [CASE-FOR-NOW](https://github.com/patrickkarle/ashe-spec/blob/master/CASE-FOR-NOW.md): Urgency case with primary-source citations; includes 7-source convergent-validation arc (Cloudflare, HUMAN Security, Google Cloud, arXiv 2506.10953, HBR, Siteimprove, Wikimedia)
+- [Architecture Decisions (18 ADRs)](https://github.com/patrickkarle/ashe-spec/blob/master/decisions/INDEX.md): Decision discipline trail
+
+## Key Architectural Commitments
+
+- Tri-surface architecture: agent-side enforcement + dev-side sealed workspaces + web-side .well-known/ashe handshakes
+- Phased enforcement: cooperating SDK (Layer 1) -> runtime hook (Layer 2) -> OS-level mediation (Layer 3) -> hardware-rooted (Layer 4)
+- Frictionless by mandate: standing capabilities + risk-tiered automation + cached approvals + inferred intent
+- Non-invasive at model layer: doesn't modify the model; doesn't limit model reasoning capability
+- Cross-vendor neutral: one protocol, many implementations
+- Composes above MCP, auth.md, OAuth, A2A, AP2, commercial agent-auth platforms
+
+## Services
+
+Phor offers technical consulting, implementation services, and technical advisory in:
+
+- AI safety operational containment
+- AI agent capability mediation system design
+- Protocol design for agentic systems
+- Large language model governance
+- Multi-agent orchestration architecture
+
+## Contact
+
+- Email: patrick.karle@phor.io
+- GitHub: https://github.com/patrickkarle
+- Brand: https://phor.io
+
+## License
+
+ASHE Protocol Specification: Apache 2.0 with patent grant. See https://github.com/patrickkarle/ashe-spec/blob/master/LICENSE
