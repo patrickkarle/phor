@@ -4,16 +4,151 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Phor &mdash; Capability-mediation protocols and integrated environments for agentic software composition</title>
-  <meta name="description" content="Phor builds software that governs how AI agents and large language models operate within software systems. Capability mediation, multi-agent orchestration, protocol-based authorization.">
+  <meta name="description" content="Phor builds software for AI agent capability mediation, multi-agent orchestration, and protocol-based authorization of large language model operations. Open ASHE protocol specification. Technical consulting in AI safety and agent infrastructure.">
   <meta name="author" content="Patrick Karle">
-  <meta property="og:title" content="Phor &mdash; Capability-mediation protocols and integrated environments for agentic software composition">
-  <meta property="og:description" content="Phor builds software that governs how AI agents and large language models operate within software systems.">
+  <meta name="keywords" content="AI agent capability mediation, AI agent governance, agent authorization protocol, capability-broker protocol, AI safety protocol, multi-agent orchestration, LLM governance, agentic composition, agent infrastructure, bounded outcomes, ASHE protocol, Phor">
+  <meta name="robots" content="index, follow">
+
+  <!-- OpenGraph -->
+  <meta property="og:title" content="Phor &mdash; Capability-mediation protocols for AI agents">
+  <meta property="og:description" content="Phor builds software for AI agent capability mediation, multi-agent orchestration, and protocol-based authorization of large language model operations. Open ASHE protocol specification.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://phor.io">
+  <meta property="og:site_name" content="Phor">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Phor &mdash; Capability-mediation protocols for AI agents">
+  <meta name="twitter:description" content="Phor builds software for AI agent capability mediation, multi-agent orchestration, and protocol-based authorization of LLM operations. Open ASHE protocol specification.">
+
   <link rel="canonical" href="https://phor.io">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- JSON-LD: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://phor.io/#organization",
+    "name": "Phor",
+    "alternateName": "PHOR",
+    "url": "https://phor.io",
+    "founder": {
+      "@id": "https://phor.io/#person"
+    },
+    "description": "Phor builds capability-mediation protocols and integrated environments for agentic software composition. The Phor system governs how AI agents and large language models operate within software systems through bounded capability authorization, multi-agent orchestration, and audit-trail discipline.",
+    "knowsAbout": [
+      "AI agent capability mediation",
+      "AI agent governance protocols",
+      "Large language model governance",
+      "Multi-agent orchestration",
+      "Agent authorization protocols",
+      "AI safety operational containment",
+      "Protocol design",
+      "Agentic composition systems",
+      "Capability-based security"
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD: Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://phor.io/#person",
+    "name": "Patrick Karle",
+    "url": "https://phor.io",
+    "email": "patrickkarle@gmail.com",
+    "jobTitle": "Founder and Systems Architect",
+    "worksFor": {
+      "@id": "https://phor.io/#organization"
+    },
+    "sameAs": [
+      "https://github.com/patrickkarle",
+      "https://www.linkedin.com/in/patrickkarle/"
+    ],
+    "knowsAbout": [
+      "AI agent capability mediation",
+      "Operational containment of AI agents",
+      "Protocol design for agentic systems",
+      "Capability-broker protocols",
+      "AI safety from the protocol layer",
+      "Multi-agent orchestration",
+      "Large language model governance"
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD: WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://phor.io/#website",
+    "url": "https://phor.io",
+    "name": "Phor",
+    "description": "Capability-mediation protocols and integrated environments for agentic software composition.",
+    "publisher": {
+      "@id": "https://phor.io/#organization"
+    },
+    "inLanguage": "en-US"
+  }
+  </script>
+
+  <!-- JSON-LD: SoftwareApplication (ASHE) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ASHE",
+    "alternateName": "ASHE Protocol",
+    "description": "ASHE is an open capability-broker protocol for AI agents acting inside software environments. When an agent takes an action, ASHE issues a time-bounded, scope-bounded capability lease that determines what the action is authorized to do, who can see it, and how it gets audited. Tri-surface architecture (agent + dev + web). Phased enforcement from cooperating SDK through hardware-rooted attestation. Composes above MCP, auth.md, and OAuth.",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Cross-platform",
+    "url": "https://github.com/patrickkarle/ashe-spec",
+    "downloadUrl": "https://github.com/patrickkarle/ashe-spec",
+    "license": "https://www.apache.org/licenses/LICENSE-2.0",
+    "publisher": {
+      "@id": "https://phor.io/#organization"
+    },
+    "author": {
+      "@id": "https://phor.io/#person"
+    },
+    "keywords": "AI agent capability mediation, agent governance protocol, large language model authorization, bounded outcomes, capability lease, multi-agent orchestration, AI safety protocol"
+  }
+  </script>
+
+  <!-- JSON-LD: ProfessionalService -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Phor Technical Consulting and Advisory",
+    "provider": {
+      "@id": "https://phor.io/#organization"
+    },
+    "description": "Technical consulting, implementation services, and technical advisory in AI safety, capability mediation, protocol design, large language model governance, and agentic system architecture.",
+    "serviceType": [
+      "AI safety technical consulting",
+      "Capability mediation system design",
+      "Agent infrastructure architecture review",
+      "Large language model governance advisory",
+      "Protocol design and conformance",
+      "ASHE protocol implementation services",
+      "Continuum deployment engineering"
+    ],
+    "areaServed": "Worldwide",
+    "email": "patrickkarle@gmail.com"
+  }
+  </script>
+
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -104,29 +239,29 @@
       margin-bottom: 0;
     }
 
-    /* Product / service blocks */
-    .product, .service {
+    /* Product / service / FAQ blocks */
+    .product, .service, .faq-item {
       margin-bottom: 32px;
     }
 
-    .product:last-child, .service:last-child {
+    .product:last-child, .service:last-child, .faq-item:last-child {
       margin-bottom: 0;
     }
 
-    .product h3, .service h3 {
+    .product h3, .service h3, .faq-item h3 {
       font-size: 1.125rem;
       font-weight: 500;
       margin-bottom: 8px;
       color: #1a1a1a;
     }
 
-    .product p, .service p {
+    .product p, .service p, .faq-item p {
       font-size: 1rem;
       margin-bottom: 8px;
       color: #2a2a2a;
     }
 
-    .product p:last-child, .service p:last-child {
+    .product p:last-child, .service p:last-child, .faq-item p:last-child {
       margin-bottom: 0;
     }
 
@@ -182,6 +317,13 @@
       margin-bottom: 0;
     }
 
+    .footer-links {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid #e5e5e5;
+      font-size: 0.8125rem;
+    }
+
     /* Mobile */
     @media (max-width: 640px) {
       main, header, footer {
@@ -232,7 +374,8 @@
     <section id="about">
       <h2>About</h2>
       <p>Phor builds software that governs how AI agents and large language models operate within software systems. The Phor system manages capability boundaries, audit trails, and protocol-based authorization for multi-agent workflows.</p>
-      <p>The architectural thesis: <em>bounded outcomes &ne; censored behavior</em>. Safety lives in a non-invasive protocol layer external to the model, rather than via internal training constraints.</p>
+      <p>Our architectural thesis: <em>bounded outcomes &ne; censored behavior</em>. Safety lives in a non-invasive protocol layer external to the model, rather than via internal training constraints. The model thinks, plans, and explores freely; the capability lease determines what actually happens in the world.</p>
+      <p>Phor's work covers AI agent capability mediation, multi-agent orchestration, large language model governance, protocol design for agentic systems, and the operational containment layer that frontier AI deployment increasingly requires.</p>
     </section>
 
     <section id="products">
@@ -240,14 +383,14 @@
 
       <div class="product">
         <h3>ASHE Protocol</h3>
-        <p>Open specification for AI agent capability mediation. Tri-surface architecture (agent + dev + web). Phased enforcement from cooperating SDK through hardware-rooted attestation. Composes above MCP, auth.md, OAuth.</p>
-        <p>Downloadable from GitHub under Apache 2.0 with patent grant.</p>
+        <p>An open specification for AI agent capability mediation. Tri-surface architecture spanning agent-side enforcement, dev-side sealed workspaces, and web-side <code>.well-known/ashe</code> handshakes. Phased enforcement from cooperating SDK through hardware-rooted attestation. Composes above MCP, auth.md, OAuth, and the commercial agent-auth platforms &mdash; ASHE is the next-layer protocol that fills the capability-mediation gap none of the foundational layers individually cover.</p>
+        <p>Downloadable under Apache 2.0 with patent grant.</p>
         <p class="cta"><a href="https://github.com/patrickkarle/ashe-spec">View ASHE on GitHub &rarr;</a></p>
       </div>
 
       <div class="product">
         <h3>Continuum</h3>
-        <p>Integrated environment for agentic composition. Currently in development; request access for early-stage partnerships and consulting engagements.</p>
+        <p>Integrated environment for agentic composition. The reference implementation within which ASHE was developed. Currently in development; partnerships and consulting engagements available now.</p>
         <p class="cta"><a href="mailto:patrickkarle@gmail.com?subject=Continuum%20access%20request">Request access &rarr;</a></p>
       </div>
     </section>
@@ -257,20 +400,49 @@
 
       <div class="service">
         <h3>Technical consulting</h3>
-        <p>AI safety, capability mediation, protocol design, agentic system architecture, large language model governance.</p>
+        <p>AI safety from the operational containment angle, capability mediation system design, protocol design for agentic systems, agent infrastructure architecture, and large language model governance.</p>
         <p class="cta"><a href="mailto:patrickkarle@gmail.com?subject=Consulting%20inquiry">Contact for consulting &rarr;</a></p>
       </div>
 
       <div class="service">
         <h3>Implementation services</h3>
-        <p>Custom ASHE integrations, Continuum deployments, capability-mediation system design, agent infrastructure architecture.</p>
+        <p>Custom ASHE protocol integrations, Continuum deployments, capability-mediation system design, agent runtime engineering, and multi-agent orchestration architecture.</p>
         <p class="cta"><a href="mailto:patrickkarle@gmail.com?subject=Implementation%20inquiry">Contact for implementation &rarr;</a></p>
       </div>
 
       <div class="service">
         <h3>Technical advisory</h3>
-        <p>Architecture reviews, AI agent governance, capability-protocol design, AI safety strategy at the operational containment layer.</p>
+        <p>Architecture reviews for agent systems, AI agent governance strategy, capability-protocol design, AI safety strategy at the operational containment layer, and protocol-design consulting for cross-vendor coordination.</p>
         <p class="cta"><a href="mailto:patrickkarle@gmail.com?subject=Advisory%20inquiry">Contact for advisory &rarr;</a></p>
+      </div>
+    </section>
+
+    <section id="what-we-work-on">
+      <h2>What we work on</h2>
+
+      <div class="faq-item">
+        <h3>AI agent capability mediation</h3>
+        <p>A protocol layer that determines what authority an AI agent holds when it acts inside software. Time-bounded, scope-bounded capability leases issued at the dispatch boundary. Not a permission system; a capability-broker.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Bounded outcomes vs censored behavior</h3>
+        <p>Most current AI safety paradigms place safeguards inside the model (RLHF, constitutional training, refusal layers, capability lobotomy). Phor's approach inverts this: safeguards live in a non-invasive protocol layer that bounds <em>outcomes</em> via capability leases, without censoring <em>behavior</em> at the model layer. The model retains full reasoning capability; the lease determines what actually happens.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Multi-agent orchestration</h3>
+        <p>Agentic composition systems where multiple agents coordinate within governed execution cells. Each cell defines local authority for its bounded unit of work; subagents inserted into the cell receive attenuated authority, not full inherited trust.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Large language model governance</h3>
+        <p>The operational containment layer that responsible deployment of capable models requires. ASHE-or-equivalent is what allows the most powerful models to be shared with humanity safely &mdash; bounded outcomes without amputating model capability.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Protocol design for the agent era</h3>
+        <p>Cross-vendor protocol work that composes above MCP, auth.md, OAuth, and commercial agent-auth platforms. ASHE is one such protocol &mdash; capability-broker, tri-surface, phased enforcement. Apache 2.0 with patent grant.</p>
       </div>
     </section>
 
@@ -283,14 +455,23 @@
         <a href="https://github.com/patrickkarle">GitHub</a>
         &nbsp;&middot;&nbsp;
         <a href="https://www.linkedin.com/in/patrickkarle/">LinkedIn</a>
+        &nbsp;&middot;&nbsp;
+        <a href="https://github.com/patrickkarle/ashe-spec">ASHE Spec</a>
       </p>
     </section>
   </main>
 
   <footer>
-    <p class="etymology"><em>"Phor"</em> &mdash; from Greek <em>-phor</em> (&phi;&oacute;&rho;&omicron;&sigmaf;), bearer or carrier of meaning. Capabilities are carriers of authority between agents and software environments.</p>
+    <p class="etymology"><em>"Phor"</em> &mdash; from Greek <em>-phor</em> (&phi;&oacute;&rho;&omicron;&sigmaf;), bearer or carrier of meaning. Capabilities are carriers of authority between agents and software environments. The naming and the architecture say the same thing in two vocabularies.</p>
     <p>&copy; 2026 Phor. All rights reserved.</p>
     <p>PHOR&trade; is a trademark of Patrick Karle.</p>
+    <p class="footer-links">
+      <a href="https://github.com/patrickkarle/ashe-spec">ASHE Protocol</a>
+      &nbsp;&middot;&nbsp;
+      <a href="https://github.com/patrickkarle/phor">Site source</a>
+      &nbsp;&middot;&nbsp;
+      <a href="/sitemap.xml">Sitemap</a>
+    </p>
   </footer>
 </body>
 </html>
