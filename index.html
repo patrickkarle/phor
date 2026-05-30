@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phor &mdash; Capability-mediation protocols and integrated environments for agentic software composition</title>
+  <meta name="description" content="Phor builds software that governs how AI agents and large language models operate within software systems. Capability mediation, multi-agent orchestration, protocol-based authorization.">
+  <meta name="author" content="Patrick Karle">
+  <meta property="og:title" content="Phor &mdash; Capability-mediation protocols and integrated environments for agentic software composition">
+  <meta property="og:description" content="Phor builds software that governs how AI agents and large language models operate within software systems.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://phor.io">
+  <link rel="canonical" href="https://phor.io">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html {
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-weight: 400;
+      line-height: 1.6;
+      color: #1a1a1a;
+      background-color: #fafafa;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    main, header, footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      padding-top: 96px;
+      padding-bottom: 64px;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    header h1 {
+      font-size: 4rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 24px;
+      line-height: 1;
+    }
+
+    header h1 .tm {
+      font-size: 1.5rem;
+      vertical-align: super;
+      font-weight: 400;
+      margin-left: 4px;
+      color: #666;
+    }
+
+    .tagline {
+      font-size: 1.25rem;
+      line-height: 1.5;
+      color: #4a4a4a;
+      max-width: 600px;
+    }
+
+    /* Main */
+    main {
+      padding-top: 64px;
+      padding-bottom: 64px;
+    }
+
+    section {
+      margin-bottom: 64px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    section h2 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #666;
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    section > p {
+      font-size: 1rem;
+      margin-bottom: 16px;
+      color: #2a2a2a;
+    }
+
+    section > p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Product / service blocks */
+    .product, .service {
+      margin-bottom: 32px;
+    }
+
+    .product:last-child, .service:last-child {
+      margin-bottom: 0;
+    }
+
+    .product h3, .service h3 {
+      font-size: 1.125rem;
+      font-weight: 500;
+      margin-bottom: 8px;
+      color: #1a1a1a;
+    }
+
+    .product p, .service p {
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: #2a2a2a;
+    }
+
+    .product p:last-child, .service p:last-child {
+      margin-bottom: 0;
+    }
+
+    .product .cta, .service .cta {
+      font-size: 0.9375rem;
+      margin-top: 8px;
+    }
+
+    /* Contact */
+    #contact p {
+      margin-bottom: 12px;
+    }
+
+    /* Links */
+    a {
+      color: #0a5b99;
+      text-decoration: none;
+      border-bottom: 1px solid #cce0ee;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    a:hover {
+      border-bottom-color: #0a5b99;
+    }
+
+    a:focus-visible {
+      outline: 2px solid #0a5b99;
+      outline-offset: 2px;
+    }
+
+    /* Footer */
+    footer {
+      padding-top: 48px;
+      padding-bottom: 64px;
+      border-top: 1px solid #e5e5e5;
+      margin-top: 32px;
+      font-size: 0.875rem;
+      color: #666;
+    }
+
+    .etymology {
+      font-style: italic;
+      margin-bottom: 24px;
+      color: #4a4a4a;
+      line-height: 1.5;
+    }
+
+    footer p {
+      margin-bottom: 8px;
+    }
+
+    footer p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Mobile */
+    @media (max-width: 640px) {
+      main, header, footer {
+        padding: 0 16px;
+      }
+
+      header {
+        padding-top: 64px;
+        padding-bottom: 48px;
+      }
+
+      header h1 {
+        font-size: 3rem;
+      }
+
+      header h1 .tm {
+        font-size: 1.125rem;
+      }
+
+      .tagline {
+        font-size: 1.125rem;
+      }
+
+      section {
+        margin-bottom: 48px;
+      }
+
+      main {
+        padding-top: 48px;
+        padding-bottom: 48px;
+      }
+    }
+
+    /* Print */
+    @media print {
+      body { background: white; }
+      a { color: #1a1a1a; border-bottom-color: transparent; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PHOR<span class="tm">&trade;</span></h1>
+    <p class="tagline">Capability-mediation protocols and integrated environments for agentic software composition.</p>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>Phor builds software that governs how AI agents and large language models operate within software systems. The Phor system manages capability boundaries, audit trails, and protocol-based authorization for multi-agent workflows.</p>
+      <p>The architectural thesis: <em>bounded outcomes &ne; censored behavior</em>. Safety lives in a non-invasive protocol layer external to the model, rather than via internal training constraints.</p>
+    </section>
+
+    <section id="products">
+      <h2>Products</h2>
+
+      <div class="product">
+        <h3>ASHE Protocol</h3>
+        <p>Open specification for AI agent capability mediation. Tri-surface architecture (agent + dev + web). Phased enforcement from cooperating SDK through hardware-rooted attestation. Composes above MCP, auth.md, OAuth.</p>
+        <p>Downloadable from GitHub under Apache 2.0 with patent grant.</p>
+        <p class="cta"><a href="https://github.com/patrickkarle/ashe-spec">View ASHE on GitHub &rarr;</a></p>
+      </div>
+
+      <div class="product">
+        <h3>Continuum</h3>
+        <p>Integrated environment for agentic composition. Currently in development; request access for early-stage partnerships and consulting engagements.</p>
+        <p class="cta"><a href="mailto:patrickkarle@gmail.com?subject=Continuum%20access%20request">Request access &rarr;</a></p>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Services</h2>
+
+      <div class="service">
+        <h3>Technical consulting</h3>
+        <p>AI safety, capability mediation, protocol design, agentic system architecture, large language model governance.</p>
+        <p class="cta"><a href="mailto:patrickkarle@gmail.com?subject=Consulting%20inquiry">Contact for consulting &rarr;</a></p>
+      </div>
+
+      <div class="service">
+        <h3>Implementation services</h3>
+        <p>Custom ASHE integrations, Continuum deployments, capability-mediation system design, agent infrastructure architecture.</p>
+        <p class="cta"><a href="mailto:patrickkarle@gmail.com?subject=Implementation%20inquiry">Contact for implementation &rarr;</a></p>
+      </div>
+
+      <div class="service">
+        <h3>Technical advisory</h3>
+        <p>Architecture reviews, AI agent governance, capability-protocol design, AI safety strategy at the operational containment layer.</p>
+        <p class="cta"><a href="mailto:patrickkarle@gmail.com?subject=Advisory%20inquiry">Contact for advisory &rarr;</a></p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><strong>Patrick Karle</strong></p>
+      <p>Founder, Phor</p>
+      <p><a href="mailto:patrickkarle@gmail.com">patrickkarle@gmail.com</a></p>
+      <p>
+        <a href="https://github.com/patrickkarle">GitHub</a>
+        &nbsp;&middot;&nbsp;
+        <a href="https://www.linkedin.com/in/patrickkarle/">LinkedIn</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p class="etymology"><em>"Phor"</em> &mdash; from Greek <em>-phor</em> (&phi;&oacute;&rho;&omicron;&sigmaf;), bearer or carrier of meaning. Capabilities are carriers of authority between agents and software environments.</p>
+    <p>&copy; 2026 Phor. All rights reserved.</p>
+    <p>PHOR&trade; is a trademark of Patrick Karle.</p>
+  </footer>
+</body>
+</html>
