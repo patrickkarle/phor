@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Phor &mdash; Capability-mediation protocols and integrated environments for agentic software composition</title>
-  <meta name="description" content="Phor builds software for AI agent capability mediation, multi-agent orchestration, and protocol-based authorization of large language model operations. Open ASHE protocol specification. Technical consulting in AI safety and agent infrastructure.">
+  <title>ASHE Protocol &mdash; open capability mediation for AI agents | Phor</title>
+  <meta name="description" content="ASHE is an open protocol that governs what an AI agent is permitted to do — capability mediation, intent declaration, audit, and explicit approval for high-risk actions — whether the agent is embedded in software or reaches it over an API or MCP. Open specification, Apache 2.0, from Phor.">
   <meta name="author" content="Patrick Karle">
-  <meta name="keywords" content="AI agent capability mediation, AI agent governance, agent authorization protocol, capability-broker protocol, AI safety protocol, multi-agent orchestration, LLM governance, agentic composition, agent infrastructure, bounded outcomes, ASHE protocol, Phor">
+  <meta name="keywords" content="ASHE, ASHE protocol, ASHE specification, ASHE AI agent, AI agent capability mediation, agent authorization protocol, capability-broker protocol, AI agent governance, large language model governance, multi-agent orchestration, agent infrastructure, Phor">
   <meta name="robots" content="index, follow">
 
   <!-- OpenGraph -->
-  <meta property="og:title" content="Phor &mdash; Capability-mediation protocols for AI agents">
-  <meta property="og:description" content="Phor builds software for AI agent capability mediation, multi-agent orchestration, and protocol-based authorization of large language model operations. Open ASHE protocol specification.">
+  <meta property="og:title" content="ASHE Protocol &mdash; open capability mediation for AI agents">
+  <meta property="og:description" content="ASHE is an open protocol that governs what an AI agent is permitted to do: capability mediation, intent declaration, audit, and explicit approval for high-risk actions. Open specification, Apache 2.0, from Phor.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://phor.io">
   <meta property="og:site_name" content="Phor">
@@ -19,8 +19,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Phor &mdash; Capability-mediation protocols for AI agents">
-  <meta name="twitter:description" content="Phor builds software for AI agent capability mediation, multi-agent orchestration, and protocol-based authorization of LLM operations. Open ASHE protocol specification.">
+  <meta name="twitter:title" content="ASHE Protocol &mdash; open capability mediation for AI agents">
+  <meta name="twitter:description" content="ASHE is an open protocol that governs what an AI agent is permitted to do: capability mediation, intent declaration, audit, explicit approval for high-risk actions. Open specification, Apache 2.0, from Phor.">
 
   <link rel="canonical" href="https://phor.io">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -204,6 +204,49 @@
       max-width: 600px;
     }
 
+    /* ASHE feature pop-out */
+    .ashe-feature {
+      border: 1px solid #cce0ee;
+      border-left: 4px solid #0a5b99;
+      background: #f4f9fc;
+      border-radius: 8px;
+      padding: 28px 28px 24px;
+      margin-bottom: 48px;
+    }
+    .ashe-feature .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #0a5b99;
+      margin-bottom: 12px;
+    }
+    .ashe-feature h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin-bottom: 12px;
+      line-height: 1.25;
+      text-transform: none;
+      letter-spacing: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .ashe-feature p {
+      font-size: 1rem;
+      color: #2a2a2a;
+      margin-bottom: 12px;
+    }
+    .ashe-feature .cta {
+      margin-top: 4px;
+      margin-bottom: 0;
+      font-size: 1.0625rem;
+    }
+    .ashe-feature .cta a {
+      font-weight: 600;
+    }
+
     /* Main */
     main {
       padding-top: 64px;
@@ -371,6 +414,13 @@
   </header>
 
   <main>
+    <aside class="ashe-feature">
+      <span class="badge">Open protocol &middot; Apache 2.0</span>
+      <h2>ASHE &mdash; the open capability-mediation protocol for AI agents</h2>
+      <p>ASHE determines what an AI agent is permitted to do, whether the agent is embedded inside software or reaches it over an API or MCP. Each operation requires a capability token; an operation the token does not grant produces no key, so the agent cannot perform it. Every action is independently verifiable, and high-risk actions require explicit approval.</p>
+      <p class="cta"><a href="https://github.com/patrickkarle/ashe-spec">Read the ASHE specification &rarr;</a></p>
+    </aside>
+
     <section id="about">
       <h2>About</h2>
       <p>Phor builds software that governs how AI agents and large language models operate within software systems. The Phor system manages capability boundaries, audit trails, and protocol-based authorization for multi-agent workflows.</p>
